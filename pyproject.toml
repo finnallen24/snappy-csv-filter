@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snappy-csv-filter"
+version = "0.3.8"
+description = "Lightweight Python CLI utility (87693f) for csv filter with clean stdout formatting."
+authors = [{ name = "finnallen24" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "BSD-3-Clause" }
+dependencies = []
+
+[project.scripts]
+csv-filter = "csv_filter.cli:main"
