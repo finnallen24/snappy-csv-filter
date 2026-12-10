@@ -1,0 +1,13 @@
+# finnallen24 local ignores (87693f)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+coverage.xml
+.mypy_cache/
+.ruff_cache/
